@@ -45,7 +45,7 @@
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-csv</artifactId>
       <!-- The version of XWiki 11.3.7, so this will be compatible with version >= 11.3.7 -->
-      <version>1.6</version>
+      <version>1.14.1</version>
     </dependency>
   </dependencies>
 </project>
